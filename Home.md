@@ -1,0 +1,2 @@
+Welcome to the Veterinaria wiki!
+El software registrara todo lo que ocurre en su clinica mostrando sus servicios compartiendo sus fotos y videos en las redes sociales en el cual los usuários podran compartir, horarios de atencion, contactos para comunicarse entre cliente y administrador o administrador y cliente para poder marcar un horário de consultas, un espacio para publicar consejos y noticias, información de los especialistas, historia de la clinica y servicios médicos.
