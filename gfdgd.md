@@ -1,1 +1,1 @@
-![](colores.PNG)
+![](https://github.com/NeidaFabiana/Veterinaria/blob/master/colores.PNG)![](colores.PNG)
