@@ -1,5 +1,4 @@
 **# Sitemap**
 ## Usuario:
-![](https://github.com/NeidaFabiana/Veterinaria/blob/master/sistemapusu.png)
-## Administrador:
-![](https://github.com/NeidaFabiana/Veterinaria/blob/master/sistemapadm.png)
+![](https://github.com/NeidaFabiana/Veterinaria/blob/master/diagramas/sistemapusu.png)## Administrador:
+![](https://github.com/NeidaFabiana/Veterinaria/blob/master/diagramas/sistemapadm.png)
