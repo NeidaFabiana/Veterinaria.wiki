@@ -1,6 +1,5 @@
 **# Paleta de Colores**
-![](https://github.com/NeidaFabiana/Veterinaria/blob/master/colores.PNG)![](colores.PNG)
-
+![](https://github.com/NeidaFabiana/Veterinaria/blob/master/otros/colores.PNG)
 Azul: El color azul simboliza todos los sentimientos que van más allá de la simple pasión y que permanecen en el tiempo. Es el color de la confianza, la simpatía y  permite que las personas se sientan tranquilas, relajadas y también es símbolo de la fidelidad.
 
 Verde: El color verde es un color relajante y refrescante que induce a quién lo contempla sensaciones de serenidad y armonía. Está íntimamente relacionado con todo lo natural, simbolizando también la vida, la fertilidad y la buena salud.
